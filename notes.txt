@@ -1,0 +1,24 @@
+28-7-2025 project setup/installation.
+29-7-2025 ... (waiting for figma access, dev mode)
+30-7-2025 project started (Incircle) day=1
+31-7-2025 project (Incircle) day=2
+1-8-2025  project (Incircle) day=3
+2-8-2025  project (Incircle) day=4
+    SUNDAY
+4-8-2025  project (client portal)
+5-8-2025  project (client portal)
+6-8-2025  project (client portal)
+7-8-2025  project (Incircle) day=5
+8-8-2025  project (Incircle) day=6
+9-8-2025  project (Incircle) day=7
+
+
+11-8-2025  project (CRM) day=1
+.
+.
+.
+19-8-2025  project (CRM) day=xx
+19-8-2025 crm completed(2:30 pm) 
+
+
+19-8-2025 (2:30 pm) starting new project(Dashboard) 

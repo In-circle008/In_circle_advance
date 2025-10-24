@@ -1,0 +1,31 @@
+.navbar {
+    border-bottom: 1px solid var(--CoolGray-20, #a5a7a9);
+    background: #003C4E;
+  padding: 8px 24px !important; /* Horizontal: 24px, Vertical: 8px */
+}
+.navbar2 {
+    border-bottom: 1px solid var(--CoolGray-20, #DDE1E6);
+    background: #003C4E;
+  padding: 8px 24px !important; /* Horizontal: 24px, Vertical: 8px */
+}
+.btn1{
+    color: #003C4E;
+    font-family: 'Roboto';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 100%; /* 16px */
+    background-color: #FFF;
+    border-radius: 31px;
+    padding: 17px;
+}
+.logo_txt{
+    color: #FFF;
+    font-family: 'Roboto';
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 110%;
+    margin-top: 5px;
+    margin-left: 5px;
+}

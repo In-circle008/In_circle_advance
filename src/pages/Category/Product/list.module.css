@@ -1,0 +1,219 @@
+/* Page title: "Shopping & Retail" */
+.pageTitle {
+  color: #003c4e;
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 140%;
+}
+
+/* Sidebar section headers: "Sub Categories", "Location", ... */
+.panelTitle {
+  color: #003c4e;
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 140%;
+}
+
+/* Sidebar links + selects body text */
+.sideLink {
+  color: rgba(0, 60, 78, 0.5);
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 140%;
+  cursor: pointer;
+}
+.sideLink:hover {
+  color: rgba(0, 60, 78, 0.75);
+}
+
+.sideSelect {
+  color: rgba(0, 60, 78, 0.5);
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 140%;
+  background-color: transparent;
+  border: 1px solid #003c4e;
+}
+
+/* Card title "TrendyMart" */
+.cardTitle {
+  color: #2e2e2e;
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+/* Active buttons (Call / Chat) — matches your Figma specs */
+.activeBtn {
+  display: flex;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: #003c4e;
+  border: 1px solid #003c4e;
+}
+.activeBtn:hover {
+  filter: brightness(1.05);
+}
+
+/* container border like your second mock */
+.box {
+  border: 1.6px solid #0a4c5d;
+  border-radius: 8px;
+  /* background:#eb5252; */
+}
+
+/* head row (selected value + chevron) */
+.head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+}
+.headValue {
+  color: rgba(0, 60, 78, 0.52); /* muted selected text */
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 140%;
+}
+
+/* list inside same border */
+.inlineList {
+  padding: 6px 6px 10px 6px;
+}
+
+.item {
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: rgba(0, 60, 78, 0.92);
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 140%;
+}
+.item:hover {
+  background: #a4bbc4;
+}
+
+/* selected item in the list (slightly bold + subtle bg) */
+.itemSelected {
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #003c4e;
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 140%;
+}
+
+/* small input box: rounded, light border, same vibe as mock */
+.miniInput {
+  width: 90px;
+  padding: 8px 28px 8px 4px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 60, 78, 0.59);
+  background: transparent;
+  color: rgba(0, 60, 78, 0.6);
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 140%;
+  outline: none;
+}
+.miniInput::-webkit-outer-spin-button,
+.miniInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.miniInput[type="number"] {
+  -moz-appearance: textfield;
+} /* Firefox */
+
+/* small “pkr” suffix inside the input */
+.inputSuffix {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(0, 60, 78, 0.6);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+/* “select like” pill for distance values */
+.selectBox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 90px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 60, 78, 0.59);
+  background: transparent;
+  color: rgba(0, 60, 78, 0.6);
+  font-family: Roboto, ui-sans-serif, system-ui;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 140%;
+}
+
+/* slider track line under the two thumbs */
+.sliderTrack {
+  height: 4px;
+  background: #0a4c5d;
+  border-radius: 9999px;
+}
+
+/* dual-range inputs stacked; thumbs styled as dark-teal circles */
+.range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 0; /* invisible, only thumbs visible */
+  width: 100%;
+  background: transparent;
+  pointer-events: none; /* let thumbs receive events only */
+}
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #003c4e;
+  border: 2px solid #003c4e;
+  cursor: pointer;
+  margin-top: -7px; /* center over track */
+}
+.range::-moz-range-thumb {
+  pointer-events: auto;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #003c4e;
+  border: 2px solid #003c4e;
+  cursor: pointer;
+}
+
+/* (optional) focus ring */
+.range:focus::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px rgba(0, 60, 78, 0.15);
+}
+.range:focus::-moz-range-thumb {
+  box-shadow: 0 0 0 4px rgba(0, 60, 78, 0.15);
+}

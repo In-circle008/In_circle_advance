@@ -1,0 +1,41 @@
+.txt1{
+    color: #7A7A7A;
+    font-family: 'Roboto';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+.txt2{
+    color: #003C4E;
+font-family: 'Roboto';
+font-size: 30px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}   
+
+.input1{
+    border-radius: 11px;
+border: 1px solid #003C4E;
+background: #FFF;
+padding: 10px;
+height: 44px;
+
+color: rgba(0, 60, 78, 0.50);
+font-family: Roboto;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+/* === Home sections + cards === */
+.homeHeading{
+  color:#003C4E;
+  font-family: Roboto, system-ui, -apple-system, Segoe UI, Arial;
+  font-size:24px;
+  font-style:normal;
+  font-weight:500;
+  line-height:100%; /* 24px */
+}
